@@ -1,0 +1,20 @@
+This exercise is designed to evaluate:
+Requirements analysis and problem-solving
+System design and technical decision-making
+Code quality and testing approach
+Documentation and communication skills
+Effective use of AI-assisted development
+Submission Expectations Please submit:
+Technical specification/approach
+Working solution
+Automated tests
+Setup and run instructions
+Key assumptions, limitations, and design decisions
+Brief summary of how AI was used during the exercise
+What We're Looking For We're less interested in additional features and more interested in:
+Clear thinking
+Well-structured solutions
+Sound engineering decisions
+Quality documentation
+Test coverage and validation approach
+These expectations are outlined in the above attached Document.
